@@ -1,0 +1,155 @@
+{
+  "repository": "TH031107/Prebot",
+  "upstream_repository": "AndrewLee20/Prebot",
+  "fork_base_commit": "2e61b9077cd9420754510e934003887ee7286575",
+  "scope": "Xavier and MLOps additions; no weights, original reports or credentials",
+  "python_syntax_target": "3.10",
+  "python_files_checked": 11,
+  "offline_tests": {
+    "build_helpers": 7,
+    "transport_state": 5
+  },
+  "jetson_gpu_rerun": false,
+  "files": [
+    {
+      "path": "docs/upstream/INTEGRATION_README.md",
+      "sha256": "b45413e713bbbad0c15a13fe9f3fcea16330dc0c54b60a7cba41ac0978f65d9f",
+      "bytes": 8166
+    },
+    {
+      "path": "docs/xavier-mlops/IMPLEMENTATION_RECORD.md",
+      "sha256": "0351bc65484949dc0ac3c7bcbafe95d6492f090b4fc70417db2341c94f5cf23f",
+      "bytes": 8295
+    },
+    {
+      "path": "docs/xavier-mlops/REPOSITORY_SEPARATION.md",
+      "sha256": "08fd22db7c15b237a49e30c131738f0811ee3f0eb5711b7d5f3fe622689ba4f8",
+      "bytes": 676
+    },
+    {
+      "path": "docs/xavier-mlops/SOURCES.md",
+      "sha256": "8cc7620e9b05c657f001cd4f849a48f2625b5904373dbe62961914b3b08885fe",
+      "bytes": 3466
+    },
+    {
+      "path": "integration/transport_test/.gitignore",
+      "sha256": "99361bd2ef0f4ce6a10924d034e26b09cf30717ab0bdde2be1aec44b692cfda7",
+      "bytes": 53
+    },
+    {
+      "path": "integration/transport_test/jetson_order_check.py",
+      "sha256": "4a7e891b2bcc4a9d071fd9868fbd07d36254f036143f74b2239840340fe2d9cc",
+      "bytes": 11002
+    },
+    {
+      "path": "integration/transport_test/README.md",
+      "sha256": "a644e9f09cfa6905d6532b8995d663352f62b1a449b809f46e59bafeae07d23f",
+      "bytes": 673
+    },
+    {
+      "path": "integration/transport_test/test_jetson_order_check.py",
+      "sha256": "766e52fdd7d91a01fd5fc020aed95587c208c0443ff6847d9e7be2f84be61686",
+      "bytes": 4760
+    },
+    {
+      "path": "mlops/.gitignore",
+      "sha256": "0f4b0d25f71ab526e842e53fb17c337edff229cd6b40206f0fb1bb8046db1802",
+      "bytes": 42
+    },
+    {
+      "path": "mlops/docs/logging-contract-v1.md",
+      "sha256": "f66392117327d5aa7df48277bbda5c4077507e1fa3843427f1949e6d65b89211",
+      "bytes": 20633
+    },
+    {
+      "path": "mlops/export_prebot_wandb.py",
+      "sha256": "621ec4a60484a428518cef90a1e3ca17f9f29314af1f26f216dfa08ba7f259ad",
+      "bytes": 7872
+    },
+    {
+      "path": "mlops/README.md",
+      "sha256": "538fe0c58825340e6f93bf00b33df89835041fbda2734fbe199d80422351fd23",
+      "bytes": 1835
+    },
+    {
+      "path": "README.md",
+      "sha256": "23618ec29568eedd7b18522456bb9f7398b9c2a1f14c92cef13d98961421b749",
+      "bytes": 1348
+    },
+    {
+      "path": "xavier/.gitignore",
+      "sha256": "27499e76a90bd180a846a12efd5d3f12bcf14a4fd826378910d3e9e13c183b52",
+      "bytes": 111
+    },
+    {
+      "path": "xavier/build/build_torch310.sh",
+      "sha256": "56a0d519b60eac4b2d0cc49f43bfdb92709d00f80b3e294619c2fbdf7afb9a33",
+      "bytes": 10434
+    },
+    {
+      "path": "xavier/build/check_plan.py",
+      "sha256": "2b7f2c5ab20de955d9bac0a2a6ad17d4d532295ada88be4add1d7f67dc046b5a",
+      "bytes": 560
+    },
+    {
+      "path": "xavier/build/constraints.txt",
+      "sha256": "2da9d368f3ad003bcf3e2bbc139978005fecbc51a556e70980a95283bb5abd66",
+      "bytes": 294
+    },
+    {
+      "path": "xavier/build/patch_cub_namespace.py",
+      "sha256": "d5cae4070258f38764549f6902703a8164da183d9a1836917b665f3ce04e5b5c",
+      "bytes": 3178
+    },
+    {
+      "path": "xavier/build/README.md",
+      "sha256": "335964a286ad4ad7f67d848b42a4b28c652ae60563b41a72e6641e55d8909ca9",
+      "bytes": 14060
+    },
+    {
+      "path": "xavier/build/test_check_plan.py",
+      "sha256": "a5a07eb430ae9edc8efe3869f4438112307732881da42b326921d9101fa78abe",
+      "bytes": 593
+    },
+    {
+      "path": "xavier/build/test_patch_cub_namespace.py",
+      "sha256": "22c38009c69d9554370c552b604ae69538e2363a93a14e7d7420ab0b289a32df",
+      "bytes": 1006
+    },
+    {
+      "path": "xavier/build/VALIDATION.md",
+      "sha256": "c54e06c3893c17b45cc8f128cdf4fc70a4eb29eb40748d64660d59e1261938dc",
+      "bytes": 1463
+    },
+    {
+      "path": "xavier/build/verify_runtime.py",
+      "sha256": "c0a8920b061a43b48ac1fc630184ace48b9f41e27e42744965e72cd5282545d3",
+      "bytes": 1944
+    },
+    {
+      "path": "xavier/README.md",
+      "sha256": "123be37a1af11adf4e63e98c62155f9cd57849d990d9072944d7dd328ae68f2d",
+      "bytes": 2811
+    },
+    {
+      "path": "xavier/server/check_c3_jetson.py",
+      "sha256": "419720506cb0cf5ba55f20083c5f1fdccec04b5d168b3979a4a73df39c7f5771",
+      "bytes": 3942
+    },
+    {
+      "path": "xavier/server/jetson_policy.py",
+      "sha256": "0c70aa2749458d3c33760abe1b726765cd31ff7e0bc47455e0c2773d5d4176f3",
+      "bytes": 4150
+    },
+    {
+      "path": "xavier/server/prepare_c3_jetson.py",
+      "sha256": "7524b07c3630015e5ed3761115c7498cb51baae32bc61114ead29374a6b0dbba",
+      "bytes": 5251
+    },
+    {
+      "path": "XAVIER_MLOPS.md",
+      "sha256": "3392d04a18b5a2b601e7ea856e3f62f5a20e54dcee9c4b16a356d7d13217970f",
+      "bytes": 1859
+    }
+  ]
+}

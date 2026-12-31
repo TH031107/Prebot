@@ -1,0 +1,15 @@
+assets/
+runs/
+envs/
+wheels/
+logs/
+__pycache__/
+*.pyc
+*.safetensors
+*.pt
+*.pth
+*.whl
+*.zip
+*.tar.gz
+.env
+.env.*
